@@ -1,0 +1,27 @@
+name: Remove an entry
+description: A project should not be on the list.
+title: "Remove "
+labels: [removal]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which project?
+    validations:
+      required: true
+  - type: dropdown
+    id: why
+    attributes:
+      label: Why?
+      options:
+        - "It is mine and I want it out"
+        - "It is abandoned or archived"
+        - "It is not safe"
+        - "It breaks another rule"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Details
+      description: If it is not safe, do not write how to attack it. Say only that there is a problem and where it was reported.

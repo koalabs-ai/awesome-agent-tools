@@ -1,0 +1,22 @@
+name: Correct an entry
+description: A name, a link, a section or a description is wrong.
+title: "Correct "
+labels: [correction]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which project?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: Where can we check it?
+      placeholder: https://

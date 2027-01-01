@@ -1,0 +1,77 @@
+name: Propose a project
+description: Add an open-source tool for AI agents to the list.
+title: "Add "
+labels: [proposal]
+body:
+  - type: markdown
+    attributes:
+      value: Please read [what fits](https://github.com/koalabs-ai/awesome-agent-tools/blob/main/CONTRIBUTING.md#what-fits) first. One project in each form.
+  - type: input
+    id: name
+    attributes:
+      label: Name of the project
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Browser and Web Data
+        - Code and Documentation
+        - Databases and Search
+        - Design and 3D
+        - Computers and Phones
+        - Files and Automation
+        - Servers and Networks
+        - Reverse Engineering
+        - Coding Agents
+        - Tools for Coding Agents
+        - Agent Skills
+        - Frameworks and Protocols
+        - Memory
+        - Running Models Yourself
+        - Testing and Safety
+        - Sandboxes
+        - Gateways
+        - I am not sure
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: What does it do?
+      description: One sentence of 20 to 120 characters, without praise.
+      placeholder: Opens a page and returns its text.
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Is the project yours?
+      options:
+        - "No, I use it"
+        - "Yes, I made it or I work on it"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else we should know?
+      description: For example, whether it needs an account, a key or a paid licence.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - label: It has an open licence, and its README says how to install it.
+          required: true
+        - label: I looked and it is not on the list.
+          required: true

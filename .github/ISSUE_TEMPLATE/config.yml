@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Propose something for the full catalog only
+    url: https://botmarket.bot/submit
+    about: The BotMarket form also takes agents and paid APIs. It needs no account.

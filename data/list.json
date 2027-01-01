@@ -1,0 +1,583 @@
+{
+  "sections": [
+    {
+      "id": "browser",
+      "title": "Browser and Web Data",
+      "about": "MCP servers and tools that let an agent open pages, click, and read what is there."
+    },
+    {
+      "id": "code",
+      "title": "Code and Documentation",
+      "about": "MCP servers that give a coding agent the repository, the docs and the picture of the project."
+    },
+    {
+      "id": "data",
+      "title": "Databases and Search",
+      "about": "MCP servers and stores an agent can query."
+    },
+    {
+      "id": "design",
+      "title": "Design and 3D",
+      "about": "MCP servers for drawing, interface design and 3D work."
+    },
+    {
+      "id": "devices",
+      "title": "Computers and Phones",
+      "about": "Tools that let an agent use a desktop or a phone."
+    },
+    {
+      "id": "work",
+      "title": "Files and Automation",
+      "about": "Tools that connect an agent to documents, apps and workflows."
+    },
+    {
+      "id": "operations",
+      "title": "Servers and Networks",
+      "about": "Monitoring tools an agent can ask."
+    },
+    {
+      "id": "reverse",
+      "title": "Reverse Engineering",
+      "about": "MCP servers for reading compiled programs."
+    },
+    {
+      "id": "agents",
+      "title": "Coding Agents",
+      "about": "Agents that write and run code, in the terminal or in the editor."
+    },
+    {
+      "id": "helpers",
+      "title": "Tools for Coding Agents",
+      "about": "Programs that run next to a coding agent: sessions, cost, memory, packages."
+    },
+    {
+      "id": "skills",
+      "title": "Agent Skills",
+      "about": "Instructions an agent loads when a task needs them, and tools to write and check them."
+    },
+    {
+      "id": "frameworks",
+      "title": "Frameworks and Protocols",
+      "about": "Libraries to build your own agent or MCP server, and the protocol agents use with each other."
+    },
+    {
+      "id": "memory",
+      "title": "Memory",
+      "about": "Tools that let an agent remember between sessions."
+    },
+    {
+      "id": "models",
+      "title": "Running Models Yourself",
+      "about": "Programs that run open models on your own computer or server."
+    },
+    {
+      "id": "testing",
+      "title": "Testing and Safety",
+      "about": "Tools to test what an agent answers and to find what can go wrong."
+    },
+    {
+      "id": "sandboxes",
+      "title": "Sandboxes",
+      "about": "Closed places where an agent can run code without touching your computer."
+    },
+    {
+      "id": "gateways",
+      "title": "Gateways",
+      "about": "One address in front of many model providers."
+    }
+  ],
+  "entries": [
+    {
+      "name": "Apify MCP Server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "section": "browser",
+      "description": "Runs the scrapers of the Apify Store from an agent; it needs an Apify account."
+    },
+    {
+      "name": "Browser Use",
+      "url": "https://github.com/browser-use/browser-use",
+      "section": "browser",
+      "description": "Python library that lets an agent complete tasks in a web browser."
+    },
+    {
+      "name": "changedetection.io",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "section": "browser",
+      "description": "Watches web pages and tells you when they change; self-hosted, with an MCP server."
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "section": "browser",
+      "description": "Gives a coding agent the Chrome DevTools, to inspect and debug a page in the browser."
+    },
+    {
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "section": "browser",
+      "description": "Drives a real browser through Playwright: open pages, click, fill in forms and read the result."
+    },
+    {
+      "name": "Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "section": "browser",
+      "description": "Python scraping library with an MCP server, from one request to a full crawl."
+    },
+    {
+      "name": "Codebase Memory",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "section": "code",
+      "description": "Keeps a local graph of your code and docs that an agent can query."
+    },
+    {
+      "name": "Context7",
+      "url": "https://github.com/upstash/context7",
+      "section": "code",
+      "description": "Brings current documentation of libraries into the agent's context."
+    },
+    {
+      "name": "GitHub MCP Server",
+      "url": "https://github.com/github/github-mcp-server",
+      "section": "code",
+      "description": "GitHub's own server: repositories, issues, pull requests and code search."
+    },
+    {
+      "name": "Chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "section": "data",
+      "description": "Search database for text and embeddings, used to give an agent your own documents."
+    },
+    {
+      "name": "MCP Toolbox for Databases",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "section": "data",
+      "description": "Google's server that gives an agent defined queries over SQL and other databases."
+    },
+    {
+      "name": "Figma Context MCP",
+      "url": "https://github.com/GLips/Figma-Context-MCP",
+      "section": "design",
+      "description": "Reads the layout of a Figma file so that a coding agent can build it."
+    },
+    {
+      "name": "MCP for Blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "section": "design",
+      "description": "Community add-on that lets a language model work in Blender."
+    },
+    {
+      "name": "Next AI Draw.io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "section": "design",
+      "description": "Draws and edits draw.io diagrams from a chat; web app, desktop app and MCP server."
+    },
+    {
+      "name": "Unity MCP",
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "section": "design",
+      "description": "Connects an assistant to the Unity Editor: assets, scenes and scripts."
+    },
+    {
+      "name": "Mobile MCP",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "section": "devices",
+      "description": "Lets an agent use iOS and Android apps on simulators, emulators and real phones."
+    },
+    {
+      "name": "Windows MCP",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "section": "devices",
+      "description": "Lets an agent use the programs of a Windows computer."
+    },
+    {
+      "name": "Composio",
+      "url": "https://github.com/ComposioHQ/composio",
+      "section": "work",
+      "description": "Connects an agent to many apps and takes care of their sign-in."
+    },
+    {
+      "name": "Karakeep",
+      "url": "https://github.com/karakeep-app/karakeep",
+      "section": "work",
+      "description": "Self-hosted place for links, notes and pictures, with automatic tags and an MCP server."
+    },
+    {
+      "name": "MarkItDown",
+      "url": "https://github.com/microsoft/markitdown",
+      "section": "work",
+      "description": "Turns PDF, Word, Excel, PowerPoint and other files into Markdown."
+    },
+    {
+      "name": "n8n MCP",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "section": "work",
+      "description": "Lets an assistant build, check and repair workflows in n8n."
+    },
+    {
+      "name": "Sim",
+      "url": "https://github.com/simstudioai/sim",
+      "section": "work",
+      "description": "Builder for agent workflows that run in the background."
+    },
+    {
+      "name": "Kubeshark",
+      "url": "https://github.com/kubeshark/kubeshark",
+      "section": "operations",
+      "description": "Shows the network traffic inside Kubernetes, to people on a page and to agents through MCP."
+    },
+    {
+      "name": "Netdata",
+      "url": "https://github.com/netdata/netdata",
+      "section": "operations",
+      "description": "Real-time metrics and logs of servers, which an agent can query through MCP."
+    },
+    {
+      "name": "OpenStatus",
+      "url": "https://github.com/openstatusHQ/openstatus",
+      "section": "operations",
+      "description": "Uptime checks, incidents and a public status page."
+    },
+    {
+      "name": "GhidraMCP",
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "section": "reverse",
+      "description": "Connects a language model to Ghidra."
+    },
+    {
+      "name": "IDA Pro MCP",
+      "url": "https://github.com/mrexodia/ida-pro-mcp",
+      "section": "reverse",
+      "description": "Connects a language model to IDA Pro; it needs an IDA Pro licence."
+    },
+    {
+      "name": "Cline",
+      "url": "https://github.com/cline/cline",
+      "section": "agents",
+      "description": "Coding agent as an editor extension, a command and a library."
+    },
+    {
+      "name": "Codex",
+      "url": "https://github.com/openai/codex",
+      "section": "agents",
+      "description": "OpenAI's coding agent for the terminal."
+    },
+    {
+      "name": "Continue",
+      "url": "https://github.com/continuedev/continue",
+      "section": "agents",
+      "description": "Open-source coding agent with an editor extension."
+    },
+    {
+      "name": "Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "section": "agents",
+      "description": "Google's agent for the terminal, with Gemini models."
+    },
+    {
+      "name": "goose",
+      "url": "https://github.com/aaif-goose/goose",
+      "section": "agents",
+      "description": "Agent that installs, edits, runs and tests with the model you choose."
+    },
+    {
+      "name": "gptme",
+      "url": "https://github.com/gptme/gptme",
+      "section": "agents",
+      "description": "Agent in the terminal that writes code, runs commands and reads the web."
+    },
+    {
+      "name": "Kilo Code",
+      "url": "https://github.com/Kilo-Org/kilocode",
+      "section": "agents",
+      "description": "Open-source coding agent for the editor and the terminal."
+    },
+    {
+      "name": "Kimi Code",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "section": "agents",
+      "description": "Moonshot AI's coding agent for the terminal."
+    },
+    {
+      "name": "Mistral Vibe",
+      "url": "https://github.com/mistralai/mistral-vibe",
+      "section": "agents",
+      "description": "Mistral's small coding agent for the terminal."
+    },
+    {
+      "name": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "section": "agents",
+      "description": "Coding agent from the Qwen team for the terminal, the editor and the browser."
+    },
+    {
+      "name": "Agent of Empires",
+      "url": "https://github.com/agent-of-empires/agent-of-empires",
+      "section": "helpers",
+      "description": "Runs and watches several coding agents from the terminal or a phone."
+    },
+    {
+      "name": "Agent Package Manager",
+      "url": "https://github.com/microsoft/apm",
+      "section": "helpers",
+      "description": "Installs and versions the skills, prompts and tools of an agent, like packages."
+    },
+    {
+      "name": "agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "section": "helpers",
+      "description": "Browser commands made for agents, for use from a shell."
+    },
+    {
+      "name": "AI Commits",
+      "url": "https://github.com/Nutlope/aicommits",
+      "section": "helpers",
+      "description": "Writes the message of a Git commit from your changes."
+    },
+    {
+      "name": "Beads",
+      "url": "https://github.com/gastownhall/beads",
+      "section": "helpers",
+      "description": "Task tracker that a coding agent reads and writes, kept with the code."
+    },
+    {
+      "name": "CC Switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "section": "helpers",
+      "description": "Desktop app to manage the settings of Claude Code, Codex, OpenCode and others."
+    },
+    {
+      "name": "ccusage",
+      "url": "https://github.com/ccusage/ccusage",
+      "section": "helpers",
+      "description": "Shows how many tokens your coding agents used and what they cost."
+    },
+    {
+      "name": "Claude Squad",
+      "url": "https://github.com/smtg-ai/claude-squad",
+      "section": "helpers",
+      "description": "Runs several terminal agents side by side."
+    },
+    {
+      "name": "code2prompt",
+      "url": "https://github.com/mufeedvh/code2prompt",
+      "section": "helpers",
+      "description": "Packs a codebase into one prompt and counts its tokens."
+    },
+    {
+      "name": "Addy Osmani's Agent Skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "section": "skills",
+      "description": "Engineering skills for coding agents, from the plan to the release."
+    },
+    {
+      "name": "Agent Skills",
+      "url": "https://github.com/agentskills/agentskills",
+      "section": "skills",
+      "description": "The specification of the skill format and its documentation."
+    },
+    {
+      "name": "Humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "section": "skills",
+      "description": "Rewrites text so that it reads less like a machine wrote it."
+    },
+    {
+      "name": "Obsidian Skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "section": "skills",
+      "description": "Teaches an agent the file formats of Obsidian: Markdown, Bases and JSON Canvas."
+    },
+    {
+      "name": "Planning with Files",
+      "url": "https://github.com/OthmanAdi/planning-with-files",
+      "section": "skills",
+      "description": "Keeps the plan and progress in files, so that an agent can resume its work."
+    },
+    {
+      "name": "SkillSpector",
+      "url": "https://github.com/NVIDIA/SkillSpector",
+      "section": "skills",
+      "description": "Scans a skill for security risks before you install it."
+    },
+    {
+      "name": "Stitch Skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "section": "skills",
+      "description": "Google's skills for designing interfaces with Stitch."
+    },
+    {
+      "name": "Superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "section": "skills",
+      "description": "Set of skills for planning, testing, debugging and reviewing code."
+    },
+    {
+      "name": "A2A",
+      "url": "https://github.com/a2aproject/A2A",
+      "section": "frameworks",
+      "description": "Open protocol for agents made by different people to work together."
+    },
+    {
+      "name": "Agent Development Kit",
+      "url": "https://github.com/google/adk-python",
+      "section": "frameworks",
+      "description": "Google's Python toolkit to build, test and deploy agents."
+    },
+    {
+      "name": "CrewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "section": "frameworks",
+      "description": "Python framework for groups of agents, each with a role."
+    },
+    {
+      "name": "FastMCP",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "section": "frameworks",
+      "description": "Python library to write MCP servers and clients in a few lines."
+    },
+    {
+      "name": "Haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "section": "frameworks",
+      "description": "Builds search and question-answering pipelines and agents in Python."
+    },
+    {
+      "name": "LangChain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "section": "frameworks",
+      "description": "Python framework for agents and applications that use language models."
+    },
+    {
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "section": "frameworks",
+      "description": "Builds agents as a graph of steps that can stop and resume."
+    },
+    {
+      "name": "LlamaIndex",
+      "url": "https://github.com/run-llama/llama_index",
+      "section": "frameworks",
+      "description": "Connects language models to your own documents and data."
+    },
+    {
+      "name": "MCP Python SDK",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "section": "frameworks",
+      "description": "The official Python library for MCP servers and clients."
+    },
+    {
+      "name": "OpenAI Agents SDK",
+      "url": "https://github.com/openai/openai-agents-python",
+      "section": "frameworks",
+      "description": "OpenAI's Python library for one agent or several working together."
+    },
+    {
+      "name": "Pydantic AI",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "section": "frameworks",
+      "description": "Python framework for agents with typed inputs and answers."
+    },
+    {
+      "name": "Rig",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "section": "frameworks",
+      "description": "Rust library for applications that use language models."
+    },
+    {
+      "name": "Semantic Kernel",
+      "url": "https://github.com/microsoft/semantic-kernel",
+      "section": "frameworks",
+      "description": "Microsoft's library to add language models to an application."
+    },
+    {
+      "name": "Engram",
+      "url": "https://github.com/Gentleman-Programming/engram",
+      "section": "memory",
+      "description": "One program with a local SQLite file that gives coding agents memory through MCP."
+    },
+    {
+      "name": "Hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "section": "memory",
+      "description": "Memory for agents that learns from earlier sessions."
+    },
+    {
+      "name": "Mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "section": "memory",
+      "description": "Memory layer that you add to an agent or an app."
+    },
+    {
+      "name": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "section": "models",
+      "description": "Runs quantized models on ordinary computers, with or without a graphics card."
+    },
+    {
+      "name": "Ollama",
+      "url": "https://github.com/ollama/ollama",
+      "section": "models",
+      "description": "Downloads and runs open models on your computer with one command."
+    },
+    {
+      "name": "vLLM",
+      "url": "https://github.com/vllm-project/vllm",
+      "section": "models",
+      "description": "Serves open models to many users at once from a server with graphics cards."
+    },
+    {
+      "name": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "section": "testing",
+      "description": "Scans a language model for known weaknesses."
+    },
+    {
+      "name": "Opik",
+      "url": "https://github.com/comet-ml/opik",
+      "section": "testing",
+      "description": "Records what an agent did step by step and evaluates its answers."
+    },
+    {
+      "name": "Presidio",
+      "url": "https://github.com/data-privacy-stack/presidio",
+      "section": "testing",
+      "description": "Finds and hides personal data in text, pictures and tables."
+    },
+    {
+      "name": "promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "section": "testing",
+      "description": "Tests prompts and agents, compares models and looks for weak points."
+    },
+    {
+      "name": "Cua",
+      "url": "https://github.com/trycua/cua",
+      "section": "sandboxes",
+      "description": "Sandboxes and drivers for agents that use a whole desktop."
+    },
+    {
+      "name": "microsandbox",
+      "url": "https://github.com/superradcompany/microsandbox",
+      "section": "sandboxes",
+      "description": "Small virtual machines for agents, on your computer or in the cloud."
+    },
+    {
+      "name": "OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "section": "sandboxes",
+      "description": "Runs the code of an agent in an isolated environment."
+    },
+    {
+      "name": "Bifrost",
+      "url": "https://github.com/maximhq/bifrost",
+      "section": "gateways",
+      "description": "Gateway for models and MCP servers, with budgets and a second provider when one fails."
+    },
+    {
+      "name": "Portkey Gateway",
+      "url": "https://github.com/Portkey-AI/gateway",
+      "section": "gateways",
+      "description": "Sends requests to many model providers through one API, with checks on what goes in and out."
+    }
+  ]
+}
